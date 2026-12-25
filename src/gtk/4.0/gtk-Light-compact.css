@@ -89,7 +89,7 @@ gridview > child {
 }
 
 gridview > child:selected {
-  outline-color: alpha(currentColor, 0.06);
+  outline-color: color-mix(in srgb, currentColor 6%, transparent);
 }
 
 gridview > child box {
@@ -304,12 +304,12 @@ entry image.right {
 
 entry undershoot.left > undershoot.left {
   box-shadow: none;
-  background: linear-gradient(to right, alpha(rgba(0, 0, 0, 0.08), 0.75), transparent 6px);
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.06), transparent 6px);
 }
 
 entry undershoot.right > undershoot.right {
   box-shadow: none;
-  background: linear-gradient(to left, alpha(rgba(0, 0, 0, 0.08), 0.75), transparent 6px);
+  background: linear-gradient(to left, rgba(0, 0, 0, 0.06), transparent 6px);
 }
 
 entry.error {
@@ -387,7 +387,7 @@ treeview entry.flat, treeview entry.flat:focus, treeview entry, treeview entry:f
 
 
 .entry-tag:hover {
-  background-image: image(alpha(currentColor, 0.08));
+  background-image: image(color-mix(in srgb, currentColor 8%, transparent));
 }
 
 :dir(ltr) .entry-tag {
@@ -548,7 +548,7 @@ popover.background button.model:focus,
 pathbar > button:focus, headerbar popover button.flat:focus:not(.suggested-action):not(.destructive-action), headerbar button:focus:not(.suggested-action):not(.destructive-action), .toolbar > button:focus,
 toolbar > button:focus, dropdown > .linked:not(.vertical) > button:focus:not(:only-child),
 combobox > .linked:not(.vertical) > button:focus:not(:only-child), toast button:focus, menubutton.osd > button:focus, infobar.error > revealer > box button:focus, infobar.warning > revealer > box button:focus, infobar.action > revealer > box button:focus, infobar.question > revealer > box button:focus, popover.background.touch-selection button:focus, popover.background.magnifier button:focus, .selection-mode headerbar windowcontrols > button:focus:not(.suggested-action):not(.destructive-action), button.flat:focus, button.flat:checked:focus {
-  box-shadow: inset 0 0 0 2px alpha(currentColor, 0.08);
+  box-shadow: inset 0 0 0 2px color-mix(in srgb, currentColor 8%, transparent);
   color: rgba(0, 0, 0, 0.87);
   border-color: transparent;
   outline: none;
@@ -563,7 +563,7 @@ popover.background button.model:hover,
 pathbar > button:hover, headerbar popover button.flat:hover:not(.suggested-action):not(.destructive-action), headerbar button:hover:not(.suggested-action):not(.destructive-action), .toolbar > button:hover,
 toolbar > button:hover, dropdown > .linked:not(.vertical) > button:hover:not(:only-child),
 combobox > .linked:not(.vertical) > button:hover:not(:only-child), toast button:hover, menubutton.osd > button:hover, infobar.error > revealer > box button:hover, infobar.warning > revealer > box button:hover, infobar.action > revealer > box button:hover, infobar.question > revealer > box button:hover, popover.background.touch-selection button:hover, popover.background.magnifier button:hover, .selection-mode headerbar windowcontrols > button:hover:not(.suggested-action):not(.destructive-action), button.flat:hover {
-  background-color: alpha(currentColor, 0.08);
+  background-color: color-mix(in srgb, currentColor 8%, transparent);
   color: rgba(0, 0, 0, 0.87);
   border-color: transparent;
   outline: none;
@@ -580,7 +580,7 @@ toolbar > button:active, dropdown > .linked:not(.vertical) > button:active:not(:
 combobox > .linked:not(.vertical) > button:active:not(:only-child), toast button:active, menubutton.osd > button:active, infobar.error > revealer > box button:active, infobar.warning > revealer > box button:active, infobar.action > revealer > box button:active, infobar.question > revealer > box button:active, popover.background.touch-selection button:active, popover.background.magnifier button:active, .selection-mode headerbar windowcontrols > button:active:not(.suggested-action):not(.destructive-action), button.flat:active {
   animation: none;
   transition: all 75ms cubic-bezier(0, 0, 0.2, 1), box-shadow 300ms cubic-bezier(0, 0, 0.2, 1);
-  background-color: alpha(currentColor, 0.16);
+  background-color: color-mix(in srgb, currentColor 16%, transparent);
   color: rgba(0, 0, 0, 0.87);
   border-color: transparent;
 }
@@ -606,7 +606,7 @@ popover.background button.model:checked,
 pathbar > button:checked, headerbar popover button.flat:checked:not(.suggested-action):not(.destructive-action), headerbar button:checked:not(.suggested-action):not(.destructive-action), .toolbar > button:checked,
 toolbar > button:checked, dropdown > .linked:not(.vertical) > button:checked:not(:only-child),
 combobox > .linked:not(.vertical) > button:checked:not(:only-child), toast button:checked, menubutton.osd > button:checked, infobar.error > revealer > box button:checked, infobar.warning > revealer > box button:checked, infobar.action > revealer > box button:checked, infobar.question > revealer > box button:checked, popover.background.touch-selection button:checked, popover.background.magnifier button:checked, .selection-mode headerbar windowcontrols > button:checked:not(.suggested-action):not(.destructive-action), button.flat:checked, button.flat:checked:hover {
-  background-color: alpha(currentColor, 0.1);
+  background-color: color-mix(in srgb, currentColor 10%, transparent);
   color: rgba(0, 0, 0, 0.87);
   outline: none;
 }
@@ -618,7 +618,7 @@ popover.background button.model:checked:disabled,
 pathbar > button:checked:disabled, headerbar button:checked:disabled:not(.suggested-action):not(.destructive-action), .toolbar > button:checked:disabled,
 toolbar > button:checked:disabled, dropdown > .linked:not(.vertical) > button:checked:disabled:not(:only-child),
 combobox > .linked:not(.vertical) > button:checked:disabled:not(:only-child), toast button:checked:disabled, menubutton.osd > button:checked:disabled, infobar.error > revealer > box button:checked:disabled, infobar.warning > revealer > box button:checked:disabled, infobar.action > revealer > box button:checked:disabled, infobar.question > revealer > box button:checked:disabled, popover.background.touch-selection button:checked:disabled, popover.background.magnifier button:checked:disabled, button.flat:checked:disabled {
-  background-color: alpha(currentColor, 0.1);
+  background-color: color-mix(in srgb, currentColor 10%, transparent);
   color: rgba(0, 0, 0, 0.38);
 }
 
@@ -694,7 +694,7 @@ button.text-button.image-button image:not(:only-child) {
 }
 
 .linked:not(.vertical) > button.flat:focus, .linked.vertical > button.flat:focus {
-  box-shadow: inset 0 0 0 9999px alpha(currentColor, 0.08);
+  box-shadow: inset 0 0 0 9999px color-mix(in srgb, currentColor 8%, transparent);
 }
 
 button.osd {
@@ -877,7 +877,7 @@ stackswitcher {
   min-height: 0;
   padding: 0 2px;
   border-radius: 4px;
-  background-color: alpha(currentColor, 0.05);
+  background-color: color-mix(in srgb, currentColor 5%, transparent);
 }
 
 stackswitcher.linked:not(.vertical) > button:not(.suggested-action):not(.destructive-action) {
@@ -892,7 +892,7 @@ stackswitcher.linked:not(.vertical) > button:not(.suggested-action):not(.destruc
 }
 
 stackswitcher.linked:not(.vertical) > button:not(.suggested-action):not(.destructive-action):focus {
-  box-shadow: inset 0 0 0 2px alpha(currentColor, 0.08);
+  box-shadow: inset 0 0 0 2px color-mix(in srgb, currentColor 8%, transparent);
 }
 
 stackswitcher.linked:not(.vertical) > button:not(.suggested-action):not(.destructive-action):hover {
@@ -1835,16 +1835,15 @@ headerbar entry image:disabled {
 }
 
 headerbar windowcontrols > button:not(.suggested-action):not(.destructive-action) {
-  min-height: 22px;
-  min-width: 22px;
-  padding: 3px 0;
-  margin-left: 2px;
-  margin-right: 2px;
-  border-radius: 4px;
+  min-height: 36px;
+  min-width: 44px;
+  padding: 0;
+  margin: 0;
+  border-radius: 0;
 }
 
 headerbar windowcontrols > button:not(.suggested-action):not(.destructive-action) > image {
-  border-radius: 4px;
+  border-radius: 0;
 }
 
 headerbar {
@@ -2030,15 +2029,19 @@ headerbar .selection-mode {
 }
 
 headerbar windowcontrols {
-  border-spacing: 4px;
+  border-spacing: 0;
+  margin-top: -4px;
+  margin-bottom: -4px;
 }
 
 headerbar windowcontrols:not(.empty).start:dir(ltr), headerbar windowcontrols:not(.empty).end:dir(rtl) {
   margin-right: 4px;
+  margin-left: -4px;
 }
 
 headerbar windowcontrols:not(.empty).start:dir(rtl), headerbar windowcontrols:not(.empty).end:dir(ltr) {
   margin-left: 4px;
+  margin-right: -4px;
 }
 
 headerbar windowcontrols > button:not(.suggested-action):not(.destructive-action), headerbar windowcontrols > button:not(.suggested-action):not(.destructive-action):hover, headerbar windowcontrols > button:not(.suggested-action):not(.destructive-action):active {
@@ -2050,24 +2053,47 @@ headerbar windowcontrols > button:not(.suggested-action):not(.destructive-action
   padding: 0;
   margin: 0;
   background-color: transparent;
+  opacity: 0;
 }
 
-headerbar windowcontrols > button:not(.suggested-action):not(.destructive-action).minimize:hover > image, headerbar windowcontrols > button:not(.suggested-action):not(.destructive-action).maximize:hover > image {
-  background-color: alpha(currentColor, 0.08);
+headerbar windowcontrols > button:not(.suggested-action):not(.destructive-action) {
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 20px 20px;
+}
+
+headerbar windowcontrols > button:not(.suggested-action):not(.destructive-action).minimize {
+  background-image: -gtk-recolor(url("assets/scalable/window-minimize-symbolic.svg"));
+}
+
+headerbar windowcontrols > button:not(.suggested-action):not(.destructive-action).maximize {
+  background-image: -gtk-recolor(url("assets/scalable/window-maximize-symbolic.svg"));
+}
+
+headerbar windowcontrols > button:not(.suggested-action):not(.destructive-action).close {
+  background-image: -gtk-recolor(url("assets/scalable/window-close-symbolic.svg"));
+}
+
+.maximized headerbar windowcontrols > button:not(.suggested-action):not(.destructive-action).maximize {
+  background-image: -gtk-recolor(url("assets/scalable/window-restore-symbolic.svg"));
+}
+
+headerbar windowcontrols > button:not(.suggested-action):not(.destructive-action).minimize:hover, headerbar windowcontrols > button:not(.suggested-action):not(.destructive-action).maximize:hover {
+  background-color: color-mix(in srgb, currentColor 8%, transparent);
   color: rgba(0, 0, 0, 0.87);
 }
 
-headerbar windowcontrols > button:not(.suggested-action):not(.destructive-action).minimize:active > image, headerbar windowcontrols > button:not(.suggested-action):not(.destructive-action).maximize:active > image {
-  background-color: alpha(currentColor, 0.16);
+headerbar windowcontrols > button:not(.suggested-action):not(.destructive-action).minimize:active, headerbar windowcontrols > button:not(.suggested-action):not(.destructive-action).maximize:active {
+  background-color: color-mix(in srgb, currentColor 16%, transparent);
   color: rgba(0, 0, 0, 0.87);
 }
 
-headerbar windowcontrols > button:not(.suggested-action):not(.destructive-action).close:hover > image {
+headerbar windowcontrols > button:not(.suggested-action):not(.destructive-action).close:hover {
   background-color: #E57373;
   color: white;
 }
 
-headerbar windowcontrols > button:not(.suggested-action):not(.destructive-action).close:active > image {
+headerbar windowcontrols > button:not(.suggested-action):not(.destructive-action).close:active {
   background-color: #E53935;
   color: white;
 }
@@ -2092,12 +2118,17 @@ headerbar.default-decoration > windowhandle > box {
   border-radius: 0;
 }
 
+headerbar.default-decoration windowcontrols {
+  margin-top: -2px;
+  margin-bottom: -2px;
+}
+
 headerbar.default-decoration windowcontrols > button:not(.suggested-action):not(.destructive-action),
 headerbar.default-decoration windowcontrols > menubutton {
   padding: 0;
-  min-height: 20px;
-  min-width: 20px;
-  margin: 0 3px;
+  min-height: 28px;
+  min-width: 36px;
+  margin: 0;
 }
 
 .solid-csd headerbar:dir(rtl), .solid-csd headerbar:dir(ltr) {
@@ -2182,7 +2213,7 @@ headerbar .pathbar {
 }
 
 .pathbar > button:last-child {
-  background-color: alpha(currentColor, 0.1);
+  background-color: color-mix(in srgb, currentColor 10%, transparent);
   color: rgba(0, 0, 0, 0.87);
   outline: none;
 }
@@ -2197,7 +2228,7 @@ treeview.view {
 }
 
 treeview.view:selected {
-  background-color: alpha(currentColor, 0.1);
+  background-color: color-mix(in srgb, currentColor 10%, transparent);
   color: rgba(0, 0, 0, 0.87);
 }
 
@@ -2228,7 +2259,7 @@ treeview.view:drop(active).before {
 treeview.view > dndtarget:drop(active) {
   border-style: solid none;
   border-width: 1px;
-  border-color: alpha(currentColor, 0.06);
+  border-color: color-mix(in srgb, currentColor 6%, transparent);
 }
 
 treeview.view > dndtarget:drop(active).after {
@@ -2413,7 +2444,7 @@ columnview.data-table > listview > row > cell {
 
 columnview ~ undershoot.top {
   box-shadow: inset 0 1px rgba(0, 0, 0, 0.08);
-  background: linear-gradient(to bottom, alpha(rgba(0, 0, 0, 0.08), 0.75), transparent 6px);
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.06), transparent 6px);
 }
 
 columnview row:not(:selected) cell editablelabel:not(.editing):focus-within {
@@ -2455,7 +2486,7 @@ menubar > item {
 
 menubar > item:hover {
   transition: none;
-  background-color: alpha(currentColor, 0.1);
+  background-color: color-mix(in srgb, currentColor 10%, transparent);
   color: rgba(0, 0, 0, 0.87);
 }
 
@@ -2492,7 +2523,7 @@ popover.menu box.inline-buttons button.image-button.model {
 }
 
 popover.menu box.inline-buttons button.image-button.model:selected {
-  background: image(alpha(currentColor, 0.06));
+  background: image(color-mix(in srgb, currentColor 6%, transparent));
 }
 
 popover.menu box.circular-buttons {
@@ -2504,7 +2535,7 @@ popover.menu box.circular-buttons button.circular.image-button.model {
 }
 
 popover.menu box.circular-buttons button.circular.image-button.model:focus {
-  background-color: alpha(currentColor, 0.06);
+  background-color: color-mix(in srgb, currentColor 6%, transparent);
 }
 
 popover.menu.background separator {
@@ -2606,7 +2637,7 @@ popover.background listview > row {
 
 popover.background listview > row:selected {
   color: rgba(0, 0, 0, 0.87);
-  background-color: alpha(currentColor, 0.06);
+  background-color: color-mix(in srgb, currentColor 6%, transparent);
 }
 
 popover.background .linked > button:not(.radio) {
@@ -3897,7 +3928,7 @@ stack scrolledwindow.frame viewport.frame list {
 }
 
 scrolledwindow > overshoot.top {
-  background-image: radial-gradient(farthest-side at top, alpha(currentColor, 0.12) 85%, alpha(currentColor, 0)), radial-gradient(farthest-side at top, alpha(currentColor, 0.05), alpha(currentColor, 0));
+  background-image: radial-gradient(farthest-side at top, color-mix(in srgb, currentColor 12%, transparent) 85%, color-mix(in srgb, currentColor 0%, transparent)), radial-gradient(farthest-side at top, color-mix(in srgb, currentColor 5%, transparent), color-mix(in srgb, currentColor 0%, transparent));
   background-size: 100% 3%, 100% 50%;
   background-repeat: no-repeat;
   background-position: top;
@@ -3907,7 +3938,7 @@ scrolledwindow > overshoot.top {
 }
 
 scrolledwindow > overshoot.bottom {
-  background-image: radial-gradient(farthest-side at bottom, alpha(currentColor, 0.12) 85%, alpha(currentColor, 0)), radial-gradient(farthest-side at bottom, alpha(currentColor, 0.05), alpha(currentColor, 0));
+  background-image: radial-gradient(farthest-side at bottom, color-mix(in srgb, currentColor 12%, transparent) 85%, color-mix(in srgb, currentColor 0%, transparent)), radial-gradient(farthest-side at bottom, color-mix(in srgb, currentColor 5%, transparent), color-mix(in srgb, currentColor 0%, transparent));
   background-size: 100% 3%, 100% 50%;
   background-repeat: no-repeat;
   background-position: bottom;
@@ -3917,7 +3948,7 @@ scrolledwindow > overshoot.bottom {
 }
 
 scrolledwindow > overshoot.left {
-  background-image: radial-gradient(farthest-side at left, alpha(currentColor, 0.12) 85%, alpha(currentColor, 0)), radial-gradient(farthest-side at left, alpha(currentColor, 0.05), alpha(currentColor, 0));
+  background-image: radial-gradient(farthest-side at left, color-mix(in srgb, currentColor 12%, transparent) 85%, color-mix(in srgb, currentColor 0%, transparent)), radial-gradient(farthest-side at left, color-mix(in srgb, currentColor 5%, transparent), color-mix(in srgb, currentColor 0%, transparent));
   background-size: 3% 100%, 50% 100%;
   background-repeat: no-repeat;
   background-position: left;
@@ -3927,7 +3958,7 @@ scrolledwindow > overshoot.left {
 }
 
 scrolledwindow > overshoot.right {
-  background-image: radial-gradient(farthest-side at right, alpha(currentColor, 0.12) 85%, alpha(currentColor, 0)), radial-gradient(farthest-side at right, alpha(currentColor, 0.05), alpha(currentColor, 0));
+  background-image: radial-gradient(farthest-side at right, color-mix(in srgb, currentColor 12%, transparent) 85%, color-mix(in srgb, currentColor 0%, transparent)), radial-gradient(farthest-side at right, color-mix(in srgb, currentColor 5%, transparent), color-mix(in srgb, currentColor 0%, transparent));
   background-size: 3% 100%, 50% 100%;
   background-repeat: no-repeat;
   background-position: right;
@@ -3938,32 +3969,32 @@ scrolledwindow > overshoot.right {
 
 scrolledwindow.undershoot-top > undershoot.top {
   box-shadow: none;
-  background: linear-gradient(to bottom, alpha(rgba(0, 0, 0, 0.08), 0.75), transparent 6px);
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.06), transparent 6px);
 }
 
 scrolledwindow.undershoot-bottom > undershoot.bottom {
   box-shadow: none;
-  background: linear-gradient(to top, alpha(rgba(0, 0, 0, 0.08), 0.75), transparent 6px);
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.06), transparent 6px);
 }
 
 scrolledwindow.undershoot-start:dir(ltr) > undershoot.left {
   box-shadow: none;
-  background: linear-gradient(to right, alpha(rgba(0, 0, 0, 0.08), 0.75), transparent 6px);
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.06), transparent 6px);
 }
 
 scrolledwindow.undershoot-start:dir(rtl) > undershoot.right {
   box-shadow: none;
-  background: linear-gradient(to left, alpha(rgba(0, 0, 0, 0.08), 0.75), transparent 6px);
+  background: linear-gradient(to left, rgba(0, 0, 0, 0.06), transparent 6px);
 }
 
 scrolledwindow.undershoot-end:dir(ltr) > undershoot.right {
   box-shadow: none;
-  background: linear-gradient(to left, alpha(rgba(0, 0, 0, 0.08), 0.75), transparent 6px);
+  background: linear-gradient(to left, rgba(0, 0, 0, 0.06), transparent 6px);
 }
 
 scrolledwindow.undershoot-end:dir(rtl) > undershoot.left {
   box-shadow: none;
-  background: linear-gradient(to right, alpha(rgba(0, 0, 0, 0.08), 0.75), transparent 6px);
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.06), transparent 6px);
 }
 
 separator {
@@ -4020,20 +4051,20 @@ row.activatable {
 }
 
 row.activatable:focus:not(:selected) {
-  box-shadow: inset 0 0 0 2px alpha(currentColor, 0.08);
+  box-shadow: inset 0 0 0 2px color-mix(in srgb, currentColor 8%, transparent);
   color: rgba(0, 0, 0, 0.87);
 }
 
 row.activatable:hover {
   transition: all 75ms cubic-bezier(0, 0, 0.2, 1), box-shadow 0ms;
-  background-color: alpha(currentColor, 0.08);
+  background-color: color-mix(in srgb, currentColor 8%, transparent);
   box-shadow: none;
   color: rgba(0, 0, 0, 0.87);
 }
 
 row.activatable.has-open-popup, row.activatable:active {
   transition: all 75ms cubic-bezier(0, 0, 0.2, 1);
-  background-color: alpha(currentColor, 0.16);
+  background-color: color-mix(in srgb, currentColor 16%, transparent);
   box-shadow: none;
   color: rgba(0, 0, 0, 0.87);
 }
@@ -4071,7 +4102,7 @@ treeexpander {
 }
 
 columnview row:not(:selected) cell editablelabel:not(.editing):focus-within {
-  outline: 2px solid alpha(currentColor, 0.06);
+  outline: 2px solid color-mix(in srgb, currentColor 6%, transparent);
 }
 
 columnview row:not(:selected) cell editablelabel.editing:focus-within {
@@ -4214,7 +4245,7 @@ calendar > grid > label.day-number {
 }
 
 calendar > grid > label.day-number.other-month {
-  color: alpha(currentColor, 0.3);
+  color: color-mix(in srgb, currentColor 30%, transparent);
 }
 
 /***********
@@ -4341,7 +4372,7 @@ stacksidebar row {
 }
 
 stacksidebar row:selected {
-  background-color: alpha(currentColor, 0.1);
+  background-color: color-mix(in srgb, currentColor 10%, transparent);
   color: #4bc8ff;
   font-weight: 500;
 }
@@ -4376,7 +4407,7 @@ stacksidebar row > label {
 }
 
 .navigation-sidebar > row:selected {
-  background-color: alpha(currentColor, 0.1);
+  background-color: color-mix(in srgb, currentColor 10%, transparent);
   color: rgba(0, 0, 0, 0.87);
   font-weight: 500;
   background-image: url("assets/selected-line.png"), url("assets/selected-line@2.png");
@@ -4386,16 +4417,16 @@ stacksidebar row > label {
 }
 
 .navigation-sidebar > row:selected:hover {
-  background-color: alpha(currentColor, 0.16);
+  background-color: color-mix(in srgb, currentColor 16%, transparent);
 }
 
 .navigation-sidebar > row:selected:focus-visible:focus-within {
   outline: none;
-  background-color: alpha(currentColor, 0.08);
+  background-color: color-mix(in srgb, currentColor 8%, transparent);
 }
 
 .navigation-sidebar > row:selected:focus-visible:focus-within:hover {
-  background-color: alpha(currentColor, 0.16);
+  background-color: color-mix(in srgb, currentColor 16%, transparent);
 }
 
 .navigation-sidebar > row:disabled {
@@ -4440,7 +4471,7 @@ placessidebar .navigation-sidebar > row > revealer {
 }
 
 placessidebar .navigation-sidebar > row:selected {
-  background-color: alpha(currentColor, 0.1);
+  background-color: color-mix(in srgb, currentColor 10%, transparent);
   color: rgba(0, 0, 0, 0.87);
   font-weight: 500;
   background-image: url("assets/selected-line.png"), url("assets/selected-line@2.png");
@@ -4475,7 +4506,7 @@ placessidebar .navigation-sidebar > row label.sidebar-label:dir(rtl) {
 }
 
 placessidebar .navigation-sidebar > row.sidebar-placeholder-row {
-  background-color: alpha(currentColor, 0.08);
+  background-color: color-mix(in srgb, currentColor 8%, transparent);
 }
 
 placessidebar .navigation-sidebar > row.sidebar-new-bookmark-row {
@@ -4488,7 +4519,7 @@ placessidebar .navigation-sidebar > row.sidebar-new-bookmark-row image.sidebar-i
 
 placessidebar .navigation-sidebar > row:drop(active) {
   transition: all 75ms cubic-bezier(0, 0, 0.2, 1), box-shadow 0ms;
-  box-shadow: inset 0 0 0 9999px alpha(currentColor, 0.08);
+  box-shadow: inset 0 0 0 9999px color-mix(in srgb, currentColor 8%, transparent);
 }
 
 placesview .server-list-button > image {
@@ -4819,7 +4850,7 @@ window.ssd {
 }
 
 .view:selected, iconview:selected, gridview > child:selected, row:selected, calendar > grid > label.day-number:selected {
-  background-color: alpha(currentColor, 0.06);
+  background-color: color-mix(in srgb, currentColor 6%, transparent);
 }
 
 flowbox > flowboxchild:selected, calendar > grid > label.today {
@@ -4941,7 +4972,7 @@ popover.emoji-picker emoji {
 }
 
 popover.emoji-picker emoji:focus, popover.emoji-picker emoji:hover {
-  background: alpha(currentColor, 0.08);
+  background: color-mix(in srgb, currentColor 8%, transparent);
 }
 
 emoji-completion-row {
@@ -4956,7 +4987,7 @@ emoji-completion-row > box {
 
 emoji-completion-row:focus, emoji-completion-row:hover,
 emoji-completion-row emoji:hover, emoji-completion-row emoji:focus {
-  background-color: alpha(currentColor, 0.08);
+  background-color: color-mix(in srgb, currentColor 8%, transparent);
   color: rgba(0, 0, 0, 0.87);
 }
 
@@ -5232,7 +5263,7 @@ label.header {
 
 calendar-view.current,
 weekgrid.current {
-  background-color: alpha(#4bc8ff, 0.3);
+  background-color: rgba(75, 200, 255, 0.3);
 }
 
 popover.events {
@@ -5296,7 +5327,7 @@ event:not(.timed).color-dark {
 }
 
 event.timed, event:not(.timed).color-light {
-  color: alpha(black, 0.75);
+  color: rgba(0, 0, 0, 0.75);
   outline-color: rgba(255, 255, 255, 0.5);
 }
 
@@ -5340,7 +5371,7 @@ button:checked:not(:backdrop) .calendar-color-image,
 .calendars-list .calendar-color-image:not(:backdrop):not(:disabled),
 .calendar-list .calendar-color-image:not(:backdrop):not(:disabled),
 .sources-button:not(:backdrop):not(:disabled) .calendar-color-image {
-  -gtk-icon-shadow: 0 1px alpha(black, 0.1);
+  -gtk-icon-shadow: 0 1px rgba(0, 0, 0, 0.1);
 }
 
 datechooser navigator {
@@ -5410,11 +5441,11 @@ datechooser button.day.today dot {
 }
 
 datechooser button.day.other-month:not(:hover), datechooser button.day.other-month:backdrop {
-  color: alpha(currentColor, 0.1);
+  color: color-mix(in srgb, currentColor 10%, transparent);
 }
 
 datechooser button.day.other-month:not(:hover) dot, datechooser button.day.other-month:backdrop dot {
-  background-color: alpha(currentColor, 0.1);
+  background-color: color-mix(in srgb, currentColor 10%, transparent);
 }
 
 datechooser button.day.other-month:hover:not(:backdrop) {
@@ -5460,7 +5491,7 @@ weekhourbar > label {
 }
 
 weekgrid > widget.now-strip {
-  background-color: alpha(#4bc8ff, 0.8);
+  background-color: rgba(75, 200, 255, 0.8);
   margin: 0 0 0 1px;
   min-height: 3px;
 }
@@ -5468,7 +5499,7 @@ weekgrid > widget.now-strip {
 weekgrid:selected, weekgrid.dnd,
 .week-header:selected,
 .week-header.dnd {
-  background-color: alpha(#4bc8ff, 0.25);
+  background-color: rgba(75, 200, 255, 0.25);
 }
 
 monthcell {
@@ -5485,11 +5516,11 @@ monthcell:hover:not(.out-of-month):not(.today) {
 }
 
 monthcell:selected {
-  background-color: alpha(#4bc8ff, 0.1);
+  background-color: rgba(75, 200, 255, 0.1);
 }
 
 monthcell:selected:hover {
-  background-color: alpha(#4bc8ff, 0.2);
+  background-color: rgba(75, 200, 255, 0.2);
 }
 
 monthcell:selected label.day-label {
@@ -5501,20 +5532,20 @@ monthcell:nth-child(7n + 1) {
 }
 
 monthcell.today {
-  background-color: alpha(#4bc8ff, 0.2);
+  background-color: rgba(75, 200, 255, 0.2);
 }
 
 monthcell.today:hover {
-  background-color: alpha(#4bc8ff, 0.3);
+  background-color: rgba(75, 200, 255, 0.3);
   color: #4bc8ff;
 }
 
 monthcell.today:selected {
-  background-color: alpha(#4bc8ff, 0.25);
+  background-color: rgba(75, 200, 255, 0.25);
 }
 
 monthcell.today:selected:hover {
-  background-color: alpha(#4bc8ff, 0.35);
+  background-color: rgba(75, 200, 255, 0.35);
 }
 
 monthcell label {
@@ -5582,7 +5613,7 @@ datechooser {
 }
 
 datechooser .current-week {
-  background: alpha(#F2F2F2, 0.7);
+  background: rgba(242, 242, 242, 0.7);
   color: rgba(0, 0, 0, 0.87);
   border-radius: 4px;
 }
@@ -5683,12 +5714,12 @@ screenshot-carousel button,
 }
 
 .category-tile.card.category-create:hover {
-  background: linear-gradient(180deg, shade(#ce8cd7, 1.07) 0%, shade(#2861c6, 1.1) 100%);
+  background: linear-gradient(180deg, #d89ce0 0%, #286ade 100%);
   color: white;
 }
 
 .category-tile.card.category-create:active {
-  background: linear-gradient(180deg, shade(#ce8cd7, 0.95) 0%, shade(#2861c6, 0.95) 100%);
+  background: linear-gradient(180deg, #c781d0 0%, #2a5db8 100%);
   color: white;
 }
 
@@ -5698,12 +5729,12 @@ screenshot-carousel button,
 }
 
 .category-tile.card.category-develop:hover {
-  background: shade(#5e5c64, 1.2);
+  background: #706d79;
   color: white;
 }
 
 .category-tile.card.category-develop:active {
-  background-color: shade(#5e5c64, 0.95);
+  background-color: #59585f;
   color: white;
 }
 
@@ -5713,12 +5744,12 @@ screenshot-carousel button,
 }
 
 .category-tile.card.category-learn:hover {
-  background: linear-gradient(180deg, shade(#2ec27e, 1.06) 30%, shade(#27a66c, 1.06) 100%);
+  background: linear-gradient(180deg, #2cd286 30%, #25b473 100%);
   color: white;
 }
 
 .category-tile.card.category-learn:active {
-  background: linear-gradient(180deg, shade(#2ec27e, 0.95) 30%, shade(#27a66c, 0.95) 100%);
+  background: linear-gradient(180deg, #2fb577 30%, #289b66 100%);
   color: white;
 }
 
@@ -5728,12 +5759,12 @@ screenshot-carousel button,
 }
 
 .category-tile.card.category-play:hover {
-  background: linear-gradient(75deg, shade(#f9e2a7, 1.07) 0%, shade(#eb5ec3, 1.07) 50%, shade(#6d53e0, 1.07) 100%);
+  background: linear-gradient(75deg, #fdecc0 0%, #f26ecc 50%, #7a61e8 100%);
   color: #393484;
 }
 
 .category-tile.card.category-play:active {
-  background: linear-gradient(75deg, shade(#f9e2a7, 0.97) 0%, shade(#eb5ec3, 0.95) 50%, shade(#6d53e0, 1.07) 100%);
+  background: linear-gradient(75deg, #f7de9d 0%, #e553bc 50%, #7a61e8 100%);
   color: #393484;
 }
 
@@ -5743,11 +5774,11 @@ screenshot-carousel button,
 }
 
 .category-tile.card.category-socialize:hover {
-  background: linear-gradient(90deg, shade(#ef4e9b, 1.08) 0%, shade(#f77466, 1.08) 100%);
+  background: linear-gradient(90deg, #f760a8 0%, #fd887c 100%);
 }
 
 .category-tile.card.category-socialize:active {
-  background: linear-gradient(90deg, shade(#ef4e9b, 0.95) 0%, shade(#f77466, 0.95) 100%);
+  background: linear-gradient(90deg, #e94493 0%, #f26859 100%);
 }
 
 .category-tile.card.category-work {
@@ -5822,7 +5853,7 @@ clamp.large .category-tile:not(.category-tile-iconless) {
 }
 
 .install-progress {
-  background-image: linear-gradient(to top, #4bc8ff 2px, alpha(#4bc8ff, 0) 2px);
+  background-image: linear-gradient(to top, #4bc8ff 2px, rgba(75, 200, 255, 0) 2px);
   background-repeat: no-repeat;
   background-position: 0 bottom;
   background-size: 0;
@@ -5988,11 +6019,11 @@ app-context-bar .context-tile {
 
 app-context-bar .context-tile:hover {
   background-image: none;
-  background-color: alpha(currentColor, 0.08);
+  background-color: color-mix(in srgb, currentColor 8%, transparent);
 }
 
 app-context-bar .context-tile.keyboard-activating, app-context-bar .context-tile:active {
-  background-color: alpha(currentColor, 0.16);
+  background-color: color-mix(in srgb, currentColor 16%, transparent);
 }
 
 app-context-bar .context-tile:focus:focus-visible {
@@ -6277,7 +6308,7 @@ splitbutton.suggested-action > button, splitbutton.suggested-action > menubutton
 }
 
 splitbutton.suggested-action > button:hover, splitbutton.suggested-action > menubutton > button:hover, splitbutton.destructive-action > button:hover, splitbutton.destructive-action > menubutton > button:hover, splitbutton.opaque > button:hover, splitbutton.opaque > menubutton > button:hover, menubutton.suggested-action > button:hover, menubutton.destructive-action > button:hover, menubutton.opaque > button:hover, button.suggested-action:hover, button.destructive-action:hover, button.opaque:hover {
-  background-image: image(alpha(currentColor, 0.1));
+  background-image: image(color-mix(in srgb, currentColor 10%, transparent));
 }
 
 splitbutton.suggested-action > button.keyboard-activating, splitbutton.suggested-action > menubutton > button.keyboard-activating, splitbutton.destructive-action > button.keyboard-activating, splitbutton.destructive-action > menubutton > button.keyboard-activating, splitbutton.opaque > button.keyboard-activating, splitbutton.opaque > menubutton > button.keyboard-activating, menubutton.suggested-action > button.keyboard-activating, menubutton.destructive-action > button.keyboard-activating, menubutton.opaque > button.keyboard-activating, button.keyboard-activating.suggested-action, button.keyboard-activating.destructive-action, button.keyboard-activating.opaque, splitbutton.suggested-action > button:active, splitbutton.suggested-action > menubutton > button:active, splitbutton.destructive-action > button:active, splitbutton.destructive-action > menubutton > button:active, splitbutton.opaque > button:active, splitbutton.opaque > menubutton > button:active, menubutton.suggested-action > button:active, menubutton.destructive-action > button:active, menubutton.opaque > button:active, button.suggested-action:active, button.destructive-action:active, button.opaque:active {
@@ -6297,7 +6328,7 @@ splitbutton.suggested-action > button:checked.keyboard-activating, splitbutton.s
 }
 
 button.opaque {
-  background-color: mix(#FFFFFF,rgba(0, 0, 0, 0.87),0.15);
+  background-color: rgba(224, 224, 224, 0.98);
   color: rgba(0, 0, 0, 0.87);
 }
 
@@ -6395,7 +6426,7 @@ menubutton.destructive-action {
 }
 
 menubutton.opaque {
-  background-color: mix(#FFFFFF,rgba(0, 0, 0, 0.87),0.15);
+  background-color: rgba(224, 224, 224, 0.98);
   color: rgba(0, 0, 0, 0.87);
 }
 
@@ -6492,7 +6523,7 @@ splitbutton.flat > separator {
 }
 
 splitbutton.flat:hover, splitbutton.flat:active, splitbutton.flat:checked {
-  background: alpha(currentColor, 0.1);
+  background: color-mix(in srgb, currentColor 10%, transparent);
   color: rgba(0, 0, 0, 0.87);
 }
 
@@ -6520,7 +6551,7 @@ splitbutton.destructive-action {
 }
 
 splitbutton.opaque {
-  background-color: mix(#FFFFFF,rgba(0, 0, 0, 0.87),0.15);
+  background-color: rgba(224, 224, 224, 0.98);
   color: rgba(0, 0, 0, 0.87);
 }
 
@@ -6596,7 +6627,7 @@ statuspage > scrolledwindow > viewport > box > clamp > box {
 
 statuspage > scrolledwindow > viewport > box > clamp > box > .icon {
   -gtk-icon-size: 128px;
-  color: alpha(currentColor, 0.45);
+  color: color-mix(in srgb, currentColor 45%, transparent);
 }
 
 statuspage > scrolledwindow > viewport > box > clamp > box > .icon:disabled {
@@ -6644,11 +6675,11 @@ list.boxed-list, .card {
 }
 
 .card.activatable:hover {
-  background-image: image(alpha(currentColor, 0.03));
+  background-image: image(color-mix(in srgb, currentColor 3%, transparent));
 }
 
 .card.activatable:active {
-  background-image: image(alpha(currentColor, 0.08));
+  background-image: image(color-mix(in srgb, currentColor 8%, transparent));
 }
 
 preferencespage > scrolledwindow > viewport > clamp > box {
@@ -6679,7 +6710,7 @@ statuspage > scrolledwindow > viewport > box > clamp > box {
 
 statuspage > scrolledwindow > viewport > box > clamp > box > .icon {
   -gtk-icon-size: 128px;
-  color: alpha(currentColor, 0.55);
+  color: color-mix(in srgb, currentColor 55%, transparent);
 }
 
 statuspage > scrolledwindow > viewport > box > clamp > box > .icon:disabled {
@@ -6812,7 +6843,7 @@ indicatorbin > indicator, indicatorbin > mask {
 indicatorbin > indicator {
   margin: 1px;
   padding: 0;
-  background: alpha(currentColor, 0.4);
+  background: color-mix(in srgb, currentColor 40%, transparent);
 }
 
 indicatorbin > indicator > label {
@@ -6885,19 +6916,19 @@ list.boxed-list > row.expander row.header, row.expander list.nested > row {
 list.content > row:not(:selected).activatable:hover, list.content > row.expander row.header:not(:selected).activatable:hover,
 list.boxed-list > row:not(:selected).activatable:hover,
 list.boxed-list > row.expander row.header:not(:selected).activatable:hover, row.expander list.nested > row:not(:selected).activatable:hover {
-  background-color: alpha(currentColor, 0.08);
+  background-color: color-mix(in srgb, currentColor 8%, transparent);
 }
 
 list.content > row:not(:selected).activatable:active, list.content > row.expander row.header:not(:selected).activatable:active,
 list.boxed-list > row:not(:selected).activatable:active,
 list.boxed-list > row.expander row.header:not(:selected).activatable:active, row.expander list.nested > row:not(:selected).activatable:active {
-  background-color: alpha(currentColor, 0.16);
+  background-color: color-mix(in srgb, currentColor 16%, transparent);
 }
 
 list.content > row:not(:selected).activatable.has-open-popup, list.content > row.expander row.header:not(:selected).activatable.has-open-popup,
 list.boxed-list > row:not(:selected).activatable.has-open-popup,
 list.boxed-list > row.expander row.header:not(:selected).activatable.has-open-popup, row.expander list.nested > row:not(:selected).activatable.has-open-popup {
-  background-color: alpha(currentColor, 0.06);
+  background-color: color-mix(in srgb, currentColor 6%, transparent);
 }
 
 row.expander {
@@ -7000,38 +7031,38 @@ flap > shadow.left,
 leaflet > shadow.left,
 navigation-view > shadow.left,
 overlay-split-view > shadow.left {
-  background-image: linear-gradient(to right, alpha(rgba(0, 0, 0, 0.08), 0.7), alpha(rgba(0, 0, 0, 0.08), 0.14) 40px, alpha(rgba(0, 0, 0, 0.08), 0) 56px), linear-gradient(to right, alpha(rgba(0, 0, 0, 0.08), 0.4), alpha(rgba(0, 0, 0, 0.08), 0.14) 7px, alpha(rgba(0, 0, 0, 0.08), 0) 24px);
+  background-image: linear-gradient(to right, rgba(0, 0, 0, 0.056), rgba(0, 0, 0, 0.011) 40px, rgba(0, 0, 0, 0) 56px), linear-gradient(to right, rgba(0, 0, 0, 0.032), rgba(0, 0, 0, 0.011) 7px, rgba(0, 0, 0, 0) 24px);
 }
 
 flap > shadow.right,
 leaflet > shadow.right,
 navigation-view > shadow.right,
 overlay-split-view > shadow.right {
-  background-image: linear-gradient(to left, alpha(rgba(0, 0, 0, 0.08), 0.7), alpha(rgba(0, 0, 0, 0.08), 0.14) 40px, alpha(rgba(0, 0, 0, 0.08), 0) 56px), linear-gradient(to left, alpha(rgba(0, 0, 0, 0.08), 0.4), alpha(rgba(0, 0, 0, 0.08), 0.14) 7px, alpha(rgba(0, 0, 0, 0.08), 0) 24px);
+  background-image: linear-gradient(to left, rgba(0, 0, 0, 0.056), rgba(0, 0, 0, 0.011) 40px, rgba(0, 0, 0, 0) 56px), linear-gradient(to left, rgba(0, 0, 0, 0.032), rgba(0, 0, 0, 0.011) 7px, rgba(0, 0, 0, 0) 24px);
 }
 
 flap > shadow.up,
 leaflet > shadow.up,
 navigation-view > shadow.up,
 overlay-split-view > shadow.up {
-  background-image: linear-gradient(to bottom, alpha(rgba(0, 0, 0, 0.08), 0.7), alpha(rgba(0, 0, 0, 0.08), 0.14) 40px, alpha(rgba(0, 0, 0, 0.08), 0) 56px), linear-gradient(to bottom, alpha(rgba(0, 0, 0, 0.08), 0.4), alpha(rgba(0, 0, 0, 0.08), 0.14) 7px, alpha(rgba(0, 0, 0, 0.08), 0) 24px);
+  background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.056), rgba(0, 0, 0, 0.011) 40px, rgba(0, 0, 0, 0) 56px), linear-gradient(to bottom, rgba(0, 0, 0, 0.032), rgba(0, 0, 0, 0.011) 7px, rgba(0, 0, 0, 0) 24px);
 }
 
 flap > shadow.down,
 leaflet > shadow.down,
 navigation-view > shadow.down,
 overlay-split-view > shadow.down {
-  background-image: linear-gradient(to top, alpha(rgba(0, 0, 0, 0.08), 0.7), alpha(rgba(0, 0, 0, 0.08), 0.14) 40px, alpha(rgba(0, 0, 0, 0.08), 0) 56px), linear-gradient(to top, alpha(rgba(0, 0, 0, 0.08), 0.4), alpha(rgba(0, 0, 0, 0.08), 0.14) 7px, alpha(rgba(0, 0, 0, 0.08), 0) 24px);
+  background-image: linear-gradient(to top, rgba(0, 0, 0, 0.056), rgba(0, 0, 0, 0.011) 40px, rgba(0, 0, 0, 0) 56px), linear-gradient(to top, rgba(0, 0, 0, 0.032), rgba(0, 0, 0, 0.011) 7px, rgba(0, 0, 0, 0) 24px);
 }
 
 toolbarview.undershoot-top scrolledwindow > undershoot.top {
   box-shadow: none;
-  background: linear-gradient(to bottom, alpha(rgba(0, 0, 0, 0.08), 0.75), transparent 6px);
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.06), transparent 6px);
 }
 
 toolbarview.undershoot-bottom scrolledwindow > undershoot.bottom {
   box-shadow: none;
-  background: linear-gradient(to top, alpha(rgba(0, 0, 0, 0.08), 0.75), transparent 6px);
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.06), transparent 6px);
 }
 
 .unfolded stacksidebar.sidebar {
@@ -7087,37 +7118,37 @@ toolbarview.undershoot-bottom scrolledwindow > undershoot.bottom {
 .sidebar-pane leaflet > shadow.left,
 .sidebar-pane navigation-view > shadow.left,
 .sidebar-pane overlay-split-view > shadow.left {
-  background-image: linear-gradient(to right, alpha(rgba(0, 0, 0, 0.08), 0.7), alpha(rgba(0, 0, 0, 0.08), 0.14) 40px, alpha(rgba(0, 0, 0, 0.08), 0) 56px), linear-gradient(to right, alpha(rgba(0, 0, 0, 0.08), 0.4), alpha(rgba(0, 0, 0, 0.08), 0.14) 7px, alpha(rgba(0, 0, 0, 0.08), 0) 24px);
+  background-image: linear-gradient(to right, rgba(0, 0, 0, 0.056), rgba(0, 0, 0, 0.011) 40px, rgba(0, 0, 0, 0) 56px), linear-gradient(to right, rgba(0, 0, 0, 0.032), rgba(0, 0, 0, 0.011) 7px, rgba(0, 0, 0, 0) 24px);
 }
 
 .sidebar-pane flap > shadow.right,
 .sidebar-pane leaflet > shadow.right,
 .sidebar-pane navigation-view > shadow.right,
 .sidebar-pane overlay-split-view > shadow.right {
-  background-image: linear-gradient(to left, alpha(rgba(0, 0, 0, 0.08), 0.7), alpha(rgba(0, 0, 0, 0.08), 0.14) 40px, alpha(rgba(0, 0, 0, 0.08), 0) 56px), linear-gradient(to left, alpha(rgba(0, 0, 0, 0.08), 0.4), alpha(rgba(0, 0, 0, 0.08), 0.14) 7px, alpha(rgba(0, 0, 0, 0.08), 0) 24px);
+  background-image: linear-gradient(to left, rgba(0, 0, 0, 0.056), rgba(0, 0, 0, 0.011) 40px, rgba(0, 0, 0, 0) 56px), linear-gradient(to left, rgba(0, 0, 0, 0.032), rgba(0, 0, 0, 0.011) 7px, rgba(0, 0, 0, 0) 24px);
 }
 
 .sidebar-pane flap > shadow.up,
 .sidebar-pane leaflet > shadow.up,
 .sidebar-pane navigation-view > shadow.up,
 .sidebar-pane overlay-split-view > shadow.up {
-  background-image: linear-gradient(to bottom, alpha(rgba(0, 0, 0, 0.08), 0.7), alpha(rgba(0, 0, 0, 0.08), 0.14) 40px, alpha(rgba(0, 0, 0, 0.08), 0) 56px), linear-gradient(to bottom, alpha(rgba(0, 0, 0, 0.08), 0.4), alpha(rgba(0, 0, 0, 0.08), 0.14) 7px, alpha(rgba(0, 0, 0, 0.08), 0) 24px);
+  background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.056), rgba(0, 0, 0, 0.011) 40px, rgba(0, 0, 0, 0) 56px), linear-gradient(to bottom, rgba(0, 0, 0, 0.032), rgba(0, 0, 0, 0.011) 7px, rgba(0, 0, 0, 0) 24px);
 }
 
 .sidebar-pane flap > shadow.down,
 .sidebar-pane leaflet > shadow.down,
 .sidebar-pane navigation-view > shadow.down,
 .sidebar-pane overlay-split-view > shadow.down {
-  background-image: linear-gradient(to top, alpha(rgba(0, 0, 0, 0.08), 0.7), alpha(rgba(0, 0, 0, 0.08), 0.14) 40px, alpha(rgba(0, 0, 0, 0.08), 0) 56px), linear-gradient(to top, alpha(rgba(0, 0, 0, 0.08), 0.4), alpha(rgba(0, 0, 0, 0.08), 0.14) 7px, alpha(rgba(0, 0, 0, 0.08), 0) 24px);
+  background-image: linear-gradient(to top, rgba(0, 0, 0, 0.056), rgba(0, 0, 0, 0.011) 40px, rgba(0, 0, 0, 0) 56px), linear-gradient(to top, rgba(0, 0, 0, 0.032), rgba(0, 0, 0, 0.011) 7px, rgba(0, 0, 0, 0) 24px);
 }
 
 .sidebar-pane banner > revealer > widget {
-  background-color: mix(#4bc8ff,#FAFAFA,0.7);
+  background-color: #c6ebfc;
   color: rgba(0, 0, 0, 0.87);
 }
 
 .sidebar-pane banner > revealer > widget:backdrop {
-  background-color: mix(#4bc8ff,#FAFAFA,0.7);
+  background-color: #c6ebfc;
 }
 
 .sidebar-pane:dir(ltr), .sidebar-pane:dir(ltr) banner > revealer > widget, .sidebar-pane.end:dir(rtl), .sidebar-pane.end:dir(rtl) banner > revealer > widget {
@@ -7185,7 +7216,7 @@ toolbarview.undershoot-bottom scrolledwindow > undershoot.bottom {
 .sidebar-pane .content-pane leaflet > shadow.left,
 .sidebar-pane .content-pane navigation-view > shadow.left,
 .sidebar-pane .content-pane overlay-split-view > shadow.left {
-  background-image: linear-gradient(to right, alpha(rgba(0, 0, 0, 0.08), 0.7), alpha(rgba(0, 0, 0, 0.08), 0.14) 40px, alpha(rgba(0, 0, 0, 0.08), 0) 56px), linear-gradient(to right, alpha(rgba(0, 0, 0, 0.08), 0.4), alpha(rgba(0, 0, 0, 0.08), 0.14) 7px, alpha(rgba(0, 0, 0, 0.08), 0) 24px);
+  background-image: linear-gradient(to right, rgba(0, 0, 0, 0.056), rgba(0, 0, 0, 0.011) 40px, rgba(0, 0, 0, 0) 56px), linear-gradient(to right, rgba(0, 0, 0, 0.032), rgba(0, 0, 0, 0.011) 7px, rgba(0, 0, 0, 0) 24px);
 }
 
 .content-pane .sidebar-pane flap > shadow.right,
@@ -7196,7 +7227,7 @@ toolbarview.undershoot-bottom scrolledwindow > undershoot.bottom {
 .sidebar-pane .content-pane leaflet > shadow.right,
 .sidebar-pane .content-pane navigation-view > shadow.right,
 .sidebar-pane .content-pane overlay-split-view > shadow.right {
-  background-image: linear-gradient(to left, alpha(rgba(0, 0, 0, 0.08), 0.7), alpha(rgba(0, 0, 0, 0.08), 0.14) 40px, alpha(rgba(0, 0, 0, 0.08), 0) 56px), linear-gradient(to left, alpha(rgba(0, 0, 0, 0.08), 0.4), alpha(rgba(0, 0, 0, 0.08), 0.14) 7px, alpha(rgba(0, 0, 0, 0.08), 0) 24px);
+  background-image: linear-gradient(to left, rgba(0, 0, 0, 0.056), rgba(0, 0, 0, 0.011) 40px, rgba(0, 0, 0, 0) 56px), linear-gradient(to left, rgba(0, 0, 0, 0.032), rgba(0, 0, 0, 0.011) 7px, rgba(0, 0, 0, 0) 24px);
 }
 
 .content-pane .sidebar-pane flap > shadow.up,
@@ -7207,7 +7238,7 @@ toolbarview.undershoot-bottom scrolledwindow > undershoot.bottom {
 .sidebar-pane .content-pane leaflet > shadow.up,
 .sidebar-pane .content-pane navigation-view > shadow.up,
 .sidebar-pane .content-pane overlay-split-view > shadow.up {
-  background-image: linear-gradient(to bottom, alpha(rgba(0, 0, 0, 0.08), 0.7), alpha(rgba(0, 0, 0, 0.08), 0.14) 40px, alpha(rgba(0, 0, 0, 0.08), 0) 56px), linear-gradient(to bottom, alpha(rgba(0, 0, 0, 0.08), 0.4), alpha(rgba(0, 0, 0, 0.08), 0.14) 7px, alpha(rgba(0, 0, 0, 0.08), 0) 24px);
+  background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.056), rgba(0, 0, 0, 0.011) 40px, rgba(0, 0, 0, 0) 56px), linear-gradient(to bottom, rgba(0, 0, 0, 0.032), rgba(0, 0, 0, 0.011) 7px, rgba(0, 0, 0, 0) 24px);
 }
 
 .content-pane .sidebar-pane flap > shadow.down,
@@ -7218,18 +7249,18 @@ toolbarview.undershoot-bottom scrolledwindow > undershoot.bottom {
 .sidebar-pane .content-pane leaflet > shadow.down,
 .sidebar-pane .content-pane navigation-view > shadow.down,
 .sidebar-pane .content-pane overlay-split-view > shadow.down {
-  background-image: linear-gradient(to top, alpha(rgba(0, 0, 0, 0.08), 0.7), alpha(rgba(0, 0, 0, 0.08), 0.14) 40px, alpha(rgba(0, 0, 0, 0.08), 0) 56px), linear-gradient(to top, alpha(rgba(0, 0, 0, 0.08), 0.4), alpha(rgba(0, 0, 0, 0.08), 0.14) 7px, alpha(rgba(0, 0, 0, 0.08), 0) 24px);
+  background-image: linear-gradient(to top, rgba(0, 0, 0, 0.056), rgba(0, 0, 0, 0.011) 40px, rgba(0, 0, 0, 0) 56px), linear-gradient(to top, rgba(0, 0, 0, 0.032), rgba(0, 0, 0, 0.011) 7px, rgba(0, 0, 0, 0) 24px);
 }
 
 .content-pane .sidebar-pane banner > revealer > widget,
 .sidebar-pane .content-pane banner > revealer > widget {
-  background-color: mix(#4bc8ff,#FFFFFF,0.7);
+  background-color: #c9eeff;
   color: rgba(0, 0, 0, 0.87);
 }
 
 .content-pane .sidebar-pane banner > revealer > widget:backdrop,
 .sidebar-pane .content-pane banner > revealer > widget:backdrop {
-  background-color: mix(#4bc8ff,#FFFFFF,0.7);
+  background-color: #c9eeff;
 }
 
 .content-pane .sidebar-pane:dir(ltr), .content-pane .sidebar-pane:dir(ltr) banner > revealer > widget, .content-pane .sidebar-pane.end:dir(rtl), .content-pane .sidebar-pane.end:dir(rtl) banner > revealer > widget,
@@ -7262,7 +7293,7 @@ toolbarview.undershoot-bottom scrolledwindow > undershoot.bottom {
 .content-pane .sidebar-pane toolbarview.undershoot-top scrolledwindow > undershoot.top,
 .sidebar-pane .content-pane toolbarview.undershoot-top scrolledwindow > undershoot.top {
   box-shadow: inset 0 1px rgba(0, 0, 0, 0.08);
-  background: linear-gradient(to bottom, alpha(rgba(0, 0, 0, 0.08), 0.75), transparent 6px);
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.06), transparent 6px);
 }
 
 .sidebar-pane toolbarview.undershoot-bottom scrolledwindow > undershoot.bottom,
@@ -7270,7 +7301,7 @@ toolbarview.undershoot-bottom scrolledwindow > undershoot.bottom {
 .content-pane .sidebar-pane toolbarview.undershoot-bottom scrolledwindow > undershoot.bottom,
 .sidebar-pane .content-pane toolbarview.undershoot-bottom scrolledwindow > undershoot.bottom {
   box-shadow: inset 0 -1px rgba(0, 0, 0, 0.08);
-  background: linear-gradient(to top, alpha(rgba(0, 0, 0, 0.08), 0.75), transparent 6px);
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.06), transparent 6px);
 }
 
 .sidebar-pane scrolledwindow.undershoot-top > undershoot.top,
@@ -7278,7 +7309,7 @@ toolbarview.undershoot-bottom scrolledwindow > undershoot.bottom {
 .content-pane .sidebar-pane scrolledwindow.undershoot-top > undershoot.top,
 .sidebar-pane .content-pane scrolledwindow.undershoot-top > undershoot.top {
   box-shadow: inset 0 1px rgba(0, 0, 0, 0.08);
-  background: linear-gradient(to bottom, alpha(rgba(0, 0, 0, 0.08), 0.75), transparent 6px);
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.06), transparent 6px);
 }
 
 .sidebar-pane scrolledwindow.undershoot-bottom > undershoot.bottom,
@@ -7286,7 +7317,7 @@ toolbarview.undershoot-bottom scrolledwindow > undershoot.bottom {
 .content-pane .sidebar-pane scrolledwindow.undershoot-bottom > undershoot.bottom,
 .sidebar-pane .content-pane scrolledwindow.undershoot-bottom > undershoot.bottom {
   box-shadow: inset 0 -1px rgba(0, 0, 0, 0.08);
-  background: linear-gradient(to top, alpha(rgba(0, 0, 0, 0.08), 0.75), transparent 6px);
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.06), transparent 6px);
 }
 
 .sidebar-pane scrolledwindow.undershoot-start:dir(ltr) > undershoot.left,
@@ -7294,7 +7325,7 @@ toolbarview.undershoot-bottom scrolledwindow > undershoot.bottom {
 .content-pane .sidebar-pane scrolledwindow.undershoot-start:dir(ltr) > undershoot.left,
 .sidebar-pane .content-pane scrolledwindow.undershoot-start:dir(ltr) > undershoot.left {
   box-shadow: inset 1px 0 rgba(0, 0, 0, 0.08);
-  background: linear-gradient(to right, alpha(rgba(0, 0, 0, 0.08), 0.75), transparent 6px);
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.06), transparent 6px);
 }
 
 .sidebar-pane scrolledwindow.undershoot-start:dir(rtl) > undershoot.right,
@@ -7302,7 +7333,7 @@ toolbarview.undershoot-bottom scrolledwindow > undershoot.bottom {
 .content-pane .sidebar-pane scrolledwindow.undershoot-start:dir(rtl) > undershoot.right,
 .sidebar-pane .content-pane scrolledwindow.undershoot-start:dir(rtl) > undershoot.right {
   box-shadow: inset -1px 0 rgba(0, 0, 0, 0.08);
-  background: linear-gradient(to left, alpha(rgba(0, 0, 0, 0.08), 0.75), transparent 6px);
+  background: linear-gradient(to left, rgba(0, 0, 0, 0.06), transparent 6px);
 }
 
 .sidebar-pane scrolledwindow.undershoot-end:dir(ltr) > undershoot.right,
@@ -7310,7 +7341,7 @@ toolbarview.undershoot-bottom scrolledwindow > undershoot.bottom {
 .content-pane .sidebar-pane scrolledwindow.undershoot-end:dir(ltr) > undershoot.right,
 .sidebar-pane .content-pane scrolledwindow.undershoot-end:dir(ltr) > undershoot.right {
   box-shadow: inset -1px 0 rgba(0, 0, 0, 0.08);
-  background: linear-gradient(to left, alpha(rgba(0, 0, 0, 0.08), 0.75), transparent 6px);
+  background: linear-gradient(to left, rgba(0, 0, 0, 0.06), transparent 6px);
 }
 
 .sidebar-pane scrolledwindow.undershoot-end:dir(rtl) > undershoot.left,
@@ -7318,7 +7349,7 @@ toolbarview.undershoot-bottom scrolledwindow > undershoot.bottom {
 .content-pane .sidebar-pane scrolledwindow.undershoot-end:dir(rtl) > undershoot.left,
 .sidebar-pane .content-pane scrolledwindow.undershoot-end:dir(rtl) > undershoot.left {
   box-shadow: inset 1px 0 rgba(0, 0, 0, 0.08);
-  background: linear-gradient(to right, alpha(rgba(0, 0, 0, 0.08), 0.75), transparent 6px);
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.06), transparent 6px);
 }
 
 toolbarview > .top-bar headerbar,
@@ -7525,12 +7556,12 @@ toolbarview > .bottom-bar.raised.border {
 
 toolbarview.undershoot-top scrolledwindow > undershoot.top {
   box-shadow: inset 0 1px rgba(0, 0, 0, 0.08);
-  background: linear-gradient(to bottom, alpha(rgba(0, 0, 0, 0.08), 0.75), transparent 6px);
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.06), transparent 6px);
 }
 
 toolbarview.undershoot-bottom scrolledwindow > undershoot.bottom {
   box-shadow: inset 0 -1px rgba(0, 0, 0, 0.08);
-  background: linear-gradient(to top, alpha(rgba(0, 0, 0, 0.08), 0.75), transparent 6px);
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.06), transparent 6px);
 }
 
 leaflet > box > scrolledwindow > viewport > widget > stack {
@@ -7587,7 +7618,7 @@ tabbar tabbox > revealer > indicator {
   min-width: 2px;
   border-radius: 2px;
   margin: 6px 4px;
-  background: alpha(#4bc8ff, 0.5);
+  background: rgba(75, 200, 255, 0.5);
 }
 
 tabbar tab {
@@ -7675,7 +7706,7 @@ tabbar tab indicator,
 dnd tab indicator {
   min-height: 2px;
   border-radius: 2px;
-  background: alpha(#4bc8ff, 0.5);
+  background: rgba(75, 200, 255, 0.5);
 }
 
 tabview:drop(active),
@@ -7802,7 +7833,7 @@ themeswitcher checkbutton.system {
 }
 
 themeswitcher checkbutton.light {
-  color: alpha(black, 0.8);
+  color: rgba(0, 0, 0, 0.8);
   background-color: white;
 }
 

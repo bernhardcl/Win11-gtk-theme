@@ -750,12 +750,12 @@ screenshot-carousel button,
     color: white;
 
     &:hover {
-      background: linear-gradient(180deg, shade(#ce8cd7, 1.07) 0%, shade(#2861c6, 1.1) 100%);
+      background: linear-gradient(180deg, gtkshade(#ce8cd7, 1.07) 0%, gtkshade(#2861c6, 1.1) 100%);
       color: white;
     }
 
     &:active {
-      background: linear-gradient(180deg, shade(#ce8cd7, .95) 0%, shade(#2861c6, .95) 100%);
+      background: linear-gradient(180deg, gtkshade(#ce8cd7, .95) 0%, gtkshade(#2861c6, .95) 100%);
       color: white;
     }
   }
@@ -765,12 +765,12 @@ screenshot-carousel button,
     color: white;
 
     &:hover {
-      background: shade(#5e5c64, 1.2);
+      background: gtkshade(#5e5c64, 1.2);
       color: white;
     }
 
     &:active {
-      background-color: shade(#5e5c64, .95);
+      background-color: gtkshade(#5e5c64, .95);
       color: white;
     }
   }
@@ -780,12 +780,12 @@ screenshot-carousel button,
     color: white;
 
     &:hover {
-      background: linear-gradient(180deg, shade(#2ec27e, 1.06) 30%, shade(#27a66c, 1.06) 100%);
+      background: linear-gradient(180deg, gtkshade(#2ec27e, 1.06) 30%, gtkshade(#27a66c, 1.06) 100%);
       color: white;
     }
 
     &:active {
-      background: linear-gradient(180deg, shade(#2ec27e, .95) 30%, shade(#27a66c, .95) 100%);
+      background: linear-gradient(180deg, gtkshade(#2ec27e, .95) 30%, gtkshade(#27a66c, .95) 100%);
       color: white;
     }
   }
@@ -795,12 +795,12 @@ screenshot-carousel button,
     color: #393484;
 
     &:hover {
-      background: linear-gradient(75deg, shade(#f9e2a7, 1.07) 0%, shade(#eb5ec3, 1.07) 50%, shade(#6d53e0, 1.07) 100%);
+      background: linear-gradient(75deg, gtkshade(#f9e2a7, 1.07) 0%, gtkshade(#eb5ec3, 1.07) 50%, gtkshade(#6d53e0, 1.07) 100%);
       color: #393484;
     }
 
     &:active {
-      background: linear-gradient(75deg, shade(#f9e2a7, .97) 0%, shade(#eb5ec3, .95) 50%, shade(#6d53e0, 1.07) 100%);
+      background: linear-gradient(75deg, gtkshade(#f9e2a7, .97) 0%, gtkshade(#eb5ec3, .95) 50%, gtkshade(#6d53e0, 1.07) 100%);
       color: #393484;
     }
   }
@@ -810,11 +810,11 @@ screenshot-carousel button,
     color: $text-secondary;
 
     &:hover {
-      background: linear-gradient(90deg, shade(#ef4e9b, 1.08) 0%, shade(#f77466, 1.08) 100%);
+      background: linear-gradient(90deg, gtkshade(#ef4e9b, 1.08) 0%, gtkshade(#f77466, 1.08) 100%);
     }
 
     &:active {
-      background: linear-gradient(90deg, shade(#ef4e9b, .95) 0%, shade(#f77466, .95) 100%);
+      background: linear-gradient(90deg, gtkshade(#ef4e9b, .95) 0%, gtkshade(#f77466, .95) 100%);
     }
   }
 

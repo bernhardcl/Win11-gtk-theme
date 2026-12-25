@@ -1,4 +1,8 @@
 
+// GTK 4: always use square, full-height window controls (Windows style),
+// regardless of the global $titlebutton tweak.
+$titlebutton: 'square';
+
 /***************
  * Base States *
  ***************/
@@ -1416,7 +1420,7 @@ searchbar > revealer > box {
 
 %square_titlebutton {
   min-height: $large-size;
-  min-width: $large-size;
+  min-width: $large-size + 8px; // a bit wider than tall, like Windows caption buttons
   padding: 0;
   margin: 0;
   border-radius: 0;
@@ -1645,6 +1649,10 @@ headerbar {
       }
     } @else {
       border-spacing: 0;
+      // cancel the vertical padding of 'headerbar > windowhandle > box'
+      // so the buttons span the full bar height
+      margin-top: -$space-size;
+      margin-bottom: -$space-size;
 
       &:not(.empty) {
         &.start:dir(ltr),
@@ -1678,28 +1686,44 @@ headerbar {
         padding: 0;
         margin: 0;
         background-color: transparent;
+        opacity: 0; // hide the icon theme glyph, the icon is drawn on the button below
       }
 
+      // Windows 11 style window control icons, independent of the icon theme.
+      // (-gtk-icon-source is ignored for images that have an icon name, so the
+      // icon is painted as a recoloured background on the button instead.)
+      & {
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: if($compact == 'false', 24px, 20px);
+      }
+      &.minimize { background-image: -gtk-recolor(url("assets/scalable/window-minimize-symbolic.svg")); }
+      &.maximize { background-image: -gtk-recolor(url("assets/scalable/window-maximize-symbolic.svg")); }
+      &.close { background-image: -gtk-recolor(url("assets/scalable/window-close-symbolic.svg")); }
+      .maximized &.maximize { background-image: -gtk-recolor(url("assets/scalable/window-restore-symbolic.svg")); }
+
+      // Paint the hover/active colour on the button itself (not on the 16px
+      // icon inside it) so it fills the whole window control.
       &.minimize,
       &.maximize {
-        &:hover > image {
+        &:hover {
           background-color: $overlay-hover;
           color: $titlebar-text;
         }
 
-        &:active > image {
+        &:active {
           background-color: $overlay-active;
           color: $titlebar-text;
         }
       }
 
       &.close {
-        &:hover > image {
+        &:hover {
           background-color: $red-300;
           color: on($red-300);
         }
 
-        &:active > image {
+        &:active {
           background-color: $red-600;
           color: on($red-600);
         }
@@ -1734,6 +1758,12 @@ headerbar {
     }
 
     windowcontrols {
+      @if $titlebutton == "square" {
+        // cancel the vertical padding of 'windowhandle > box' (see above)
+        margin-top: $space-size / -2;
+        margin-bottom: $space-size / -2;
+      }
+
       > button:not(.suggested-action):not(.destructive-action),
       > menubutton {
         padding: 0;
@@ -1744,7 +1774,7 @@ headerbar {
           margin: 0 3px;
         } @else {
           min-height: $medium-size;
-          min-width: $medium-size;
+          min-width: $medium-size + 8px;
           margin: 0;
         }
       }

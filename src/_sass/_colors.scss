@@ -4,16 +4,32 @@
 @import 'tweaks-temp';
 @import 'color-palette';
 
+// GTK 4 deprecated the alpha(), mix() and shade() CSS functions. When compiling
+// for GTK 4 ($gtk4: true, set in src/gtk/4.0/*.scss) plain colours are
+// calculated here, and anything else uses color-mix(). GTK 3 keeps the old output.
+$gtk4: false !default;
+
 @function gtkalpha($c, $a) {
+  @if $gtk4 {
+    @if type-of($c) == 'color' { @return rgba($c, alpha($c) * $a); }
+    @return unquote("color-mix(in srgb, #{$c} #{percentage($a)}, transparent)");
+  }
   @return unquote("alpha(#{$c}, #{$a})");
 }
 
 @function gtkmix($c1,$c2,$r) {
+  @if $gtk4 {
+    @if type-of($c1) == 'color' and type-of($c2) == 'color' { @return mix($c1, $c2, $r); }
+    @return unquote("color-mix(in srgb, #{$c1} #{$r}, #{$c2})");
+  }
   $ratio: 1 -  $r / 100%; // match SCSS mix()
   @return unquote("mix(#{$c1},#{$c2},#{$ratio})");
 }
 
 @function gtkshade($c,$s) {
+  @if $gtk4 and type-of($c) == 'color' {
+    @return hsla(hue($c), min(100%, saturation($c) * $s), min(100%, lightness($c) * $s), alpha($c));
+  }
   @return unquote("shade(#{$c},#{$s})");
 }
 
